@@ -1,14 +1,14 @@
 
 name: First Workflow
 
-'on': 
-    push:
-      branches:
-        - main
-    pull_request:
-        branches:
-          - main
+on:
+  push:
+    branches:
+      - main
 
+  pull_request:
+    branches:
+      - main
 
 jobs:
   first-job:
@@ -27,19 +27,18 @@ jobs:
       - name: Install Dependencies
         run: npm ci
 
-      - name: install vite
-        run: npm install -D vitest
+      - name: Run ESLint
+        run: npm run lint
 
-      
-
-      
+      - name: Run Test Cases
+        run: npm run test
 
       - name: Make React Build
         run: npm run build
 
-      - name: create artifeccts
+      - name: Create Artifacts
         uses: actions/upload-artifact@v4
-        with: 
+        with:
           name: react-build
-          path: dict/
+          path: dist/
           retention-days: 7
