@@ -30,10 +30,10 @@ jobs:
       - name: install vite
         run: npm install -D vitest
 
-      - name: run eslint in app
-        run: npm run lint
-
       
+
+      - name: run test cases
+        run: npm run test
 
       - name: Make React Build
         run: npm run build
