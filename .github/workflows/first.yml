@@ -41,3 +41,4 @@ jobs:
         with: 
           name: react-build
           path: dict/
+          retention-days: 7
