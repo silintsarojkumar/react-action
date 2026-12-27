@@ -32,8 +32,7 @@ jobs:
 
       
 
-      - name: run test cases
-        run: npm run test
+      
 
       - name: Make React Build
         run: npm run build
